@@ -110,8 +110,8 @@ class HeroDataStore:
         """Return Discord named-asset key for the hero, e.g. "hero_inferno"."""
         custom_icons = {
             "bebop": "https://files.catbox.moe/0yi2g2.png",
-            "ivy": "https://files.catbox.moe/zvbcow.png",
-            "tengu": "https://files.catbox.moe/zvbcow.png",
+            "ivy": "https://files.catbox.moe/4k22ww.png",
+            "tengu": "https://files.catbox.moe/4k22ww.png",
         }
         if codename.lower() in custom_icons:
             return custom_icons[codename.lower()]
