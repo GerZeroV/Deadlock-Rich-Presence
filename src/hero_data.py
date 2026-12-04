@@ -108,6 +108,12 @@ class HeroDataStore:
 
     def asset_key(self, codename: str) -> str:
         """Return Discord named-asset key for the hero, e.g. "hero_inferno"."""
+        custom_icons = {
+            "bebop": "https://cdn.discordapp.com/attachments/1035300632539701270/1575732289562869801/deadlock-bebop.png?ex=6b143dcd&is=6b12ec4d&hm=b1b1ce701d1244351455f5609d9c328dd50eea197c8cd0606bead436d2ad7ecf&",
+            "ivy": "https://cdn.discordapp.com/attachments/1035300632539701270/1578492992040337448/win_tengu_3d_psd.png?ex=6b1465a8&is=6b131428&hm=a90707514d6aa5b5070bd6cb0e881984b55cad7c3d34a4675ce0d4d997b22aa7&",
+        }
+        if codename.lower() in custom_icons:
+            return custom_icons[codename.lower()]
         info = self.get(codename)
         if info:
             return info["asset_key"]
